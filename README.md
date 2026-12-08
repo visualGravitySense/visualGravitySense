@@ -6,7 +6,7 @@
 
 
 
-# 🚀 New Initiative Launch!
+### 🚀 New Initiative Launch!
 
 ### *Data-driven design insights for your digital presence*
 
